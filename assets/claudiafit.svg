@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <circle cx="150" cy="150" r="128" fill="#D6577C"/>
+  <!-- a slim C that frames the shoe; the opening faces the way it runs -->
+  <path d="M 225.5 87.5 A 98 98 0 1 0 225.5 212.5" fill="none" stroke="#FBF6F3" stroke-opacity="0.75" stroke-width="7" stroke-linecap="round"/>
+  <!-- a running shoe inside the C, toe to the right, tipped as if pushing off -->
+  <g transform="translate(146 154) rotate(-12) scale(2.0)">
+    <!-- low, forward-leaning upper with a raised heel counter -->
+    <path d="M -44 10 Q -52 -6 -46 -23 Q -40 -26 -35 -18 Q -26 -9 -14 -15 L -3 -23 Q 3 -25 8 -19 Q 22 -4 44 -2 Q 57 0 58 7 L 50 13 Z" fill="#7A68C9" stroke="#F6EAD7" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- laces -->
+    <path d="M -5 -13 L 4 -19 M 3 -7 L 12 -13 M 12 -2 L 20 -8" stroke="#F6EAD7" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- speed stripes -->
+    <path d="M -37 4 Q -16 5 1 -9 M -23 9 Q -4 8 12 -3" fill="none" stroke="#F6EAD7" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- thick curved midsole: flared heel, upturned toe -->
+    <path d="M -50 7 Q -22 12 12 10 Q 40 10 59 2 Q 64 12 50 20 Q 36 27 8 25 Q -4 20 -16 25 L -42 27 Q -57 26 -50 7 Z" fill="#F6EAD7"/>
+    <!-- outsole -->
+    <path d="M -49 27 Q -45 31 -38 30 L -17 28 M 7 28.5 Q 34 31 50 23" fill="none" stroke="#3B2335" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
